@@ -29,7 +29,7 @@ The PAL interfaces are implemented as C++ pure virtual classes.
 * enable()
 * disable()
 
-Find the complete specification for each function of the GPIO PAL interface in the [PAL Interface]() Doxygen docs section.
+Find the complete specification for each function of the GPIO PAL interface in the [PAL Interface](https://curly-lamp-c15cd16d.pages.github.io/doxygen/html/d3/d81/classpasco2_1_1_g_p_i_o.html) Doxygen docs section.
 
 ### Timer PAL API
 
@@ -41,7 +41,7 @@ Find the complete specification for each function of the GPIO PAL interface in t
 * elapsedMicro()      
 * delay()
 
-Find the complete specification for each function of the Timer PAL interface in the [PAL Interface]() Doxygen docs section.
+Find the complete specification for each function of the Timer PAL interface in the [PAL Interface](https://curly-lamp-c15cd16d.pages.github.io/doxygen/html/dd/d0f/classpasco2_1_1_timer.html) Doxygen docs section.
 
 ### I2C PAL API
 
@@ -53,7 +53,7 @@ Find the complete specification for each function of the Timer PAL interface in 
 
 The I2C PAL module is only required if the Serial API is implemented in terms of the I2C core library class. 
 
-Find the complete specification for each function of the I2C PAL interface in the [PAL Interface]() Doxygen docs section.
+Find the complete specification for each function of the I2C PAL interface in the [PAL Interface](https://curly-lamp-c15cd16d.pages.github.io/doxygen/html/df/d1f/classpasco2_1_1_i2_c_p_a_l.html) Doxygen docs section.
 
 ### UART PAL API
 
@@ -66,7 +66,7 @@ Find the complete specification for each function of the I2C PAL interface in th
 
 The UART PAL module is only required if the Serial API is implemented in terms of the UART core library class. 
 
-Find the complete specification for each function of the UART PAL interface in the [PAL Interface]() Doxygen docs section.
+Find the complete specification for each function of the UART PAL interface in the [PAL Interface](https://curly-lamp-c15cd16d.pages.github.io/doxygen/html/d7/d41/classpasco2_1_1_u_a_r_t_p_a_l.html) Doxygen docs section.
 
 ### PWM PAL API
 
@@ -78,7 +78,7 @@ The PWM PAL module is only required if the Pulse API used.
 An GPIO + Timer based PWM input readout module is already implemented in the core library based on the PWM PAL interface.
 Alternatively, a hardware peripheral based PWM signal readout module can be implemented specifically for a framework and platform.
 
-Find the complete specification for each function of the Timer PAL interface in the [PAL Interface]() Doxygen docs section.
+Find the complete specification for each function of the Timer PAL interface in the [PAL Interface](https://curly-lamp-c15cd16d.pages.github.io/doxygen/html/de/d81/classpasco2_1_1_p_w_m.html) Doxygen docs section.
 
 ### Logger PAL API
 
@@ -88,4 +88,4 @@ Find the complete specification for each function of the Timer PAL interface in 
 
 The Logger module is only required if enabled for debugging purposes. 
 
-Find the complete specification for each function of the Logger PAL interface in the [PAL Interface]() Doxygen docs section.
+Find the complete specification for each function of the Logger PAL interface in the [PAL Interface](https://curly-lamp-c15cd16d.pages.github.io/doxygen/html/d5/d07/classpasco2_1_1_logger_p_a_l.html) Doxygen docs section.

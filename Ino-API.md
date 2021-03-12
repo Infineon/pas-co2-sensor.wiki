@@ -29,4 +29,4 @@ Inherited from core [Pulse API](PAS-CO2-Pulse-API):
 * getCO2()
 * reset()
 
-Find the complete documentation for each of the Arduino functions and and rest of the library code structures in the [Arduino API]() Doxygen docs section.
+Find the complete documentation for each of the Arduino functions and and rest of the library code structures in the [Arduino API](https://curly-lamp-c15cd16d.pages.github.io/doxygen/html/d4/d10/group__co2ino.html) Doxygen docs section.
