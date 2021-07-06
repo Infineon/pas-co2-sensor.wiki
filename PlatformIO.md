@@ -21,4 +21,4 @@ lib_deps =
 pas-co2-sensor
     
 # Using the repository URL
-    https://github.com/Infineon/pasc-co2-sensor.git#master
+    https://github.com/Infineon/arduino-pas-co2-sensor.git#master

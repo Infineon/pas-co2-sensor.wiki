@@ -1,6 +1,6 @@
 ### Overview
 
-In this quick tutorial we will go through one of the PAS CO2 sensor examples available using the Shield2Go and the XMC microcontroller family in Arduino.
+In this quick tutorial we will go through one of the PAS CO2 sensor examples available using the Shield2Go or the Miniboard and the XMC microcontroller family in Arduino.
 
 ### Required experience
 
@@ -13,7 +13,8 @@ In this quick tutorial we will go through one of the PAS CO2 sensor examples ava
 
 Name         | Picture |
 ---          |---      |
-[PAS CO2 Sensor Shield2Go]() | <img src="img/pas-co2-s2go-front.jpg" width=115> |
+[PAS CO2 Sensor Shield2Go]() (Coming soon) | <img src="img/pas-co2-s2go-front.jpg" width=115> |
+or [PAS CO2 Miniboard](https://www.infineon.com/cms/en/product/evaluation-boards/eval_pasco2_miniboard/)| <img src="img/pas-co2-miniboard.jpg" width=80> |
 [XMC 2Go](https://www.infineon.com/cms/de/product/evaluation-boards/kit_xmc_2go_xmc1100_v1/) |<img src="img/xmc2go.jpg" height="50px"> |
 Pin headers (included with the boards) |
 Micro-USB to USB A cable |
@@ -36,14 +37,27 @@ Micro-USB to USB A cable |
 
 2. **Install the library**. In the Arduino IDE, go to the menu *Sketch > Include library > Library Manager*. Type **pas-co2-sensor** and install the library.
 
-    <img src="img/ard-library-manager.png" width="500">
+    <!-- <img src="img/ard-library-manager.png" width="500"> -->
 
 
 #### Hardware Setup
 
-The PAS CO2 Sensor Shield2Go just needs to be stacked on the XMC 2Go microcontroller board. 
+For this example we are going to use the I2C serial interface. 
 
-<img src="img/pas-co2-xmc2go-small.jpg" width="250">
+##### A. Shield2Go
+
+If you are using the PAS CO2 Sensor Shield2Go, it just need to be stacked on the XMC 2Go microcontroller board. Be sure that that the corresponding solder jumper are set for I2C mode, and PSEL is pulled to GND. 
+Check the [Shield2Go Manual]() (Coming soon) for complete details.
+
+<!-- <img src="img/pas-co2-xmc2go-small.jpg" width="250"> -->
+
+Then, simply connect it to the computer with the USB cable. 
+
+##### B. Miniboard
+
+In order to use the I2C interface we need to add a 10 Kohm pull-up resistors to the SDA and SCL lines, and a 12VDC voltage needs to be additionally provided to VDD12V pin. Connect the boards as shown in the following diagram:
+
+<img src="img/xmc2go-miniboard-i2c-conn-diag.png" width="600">
 
 Then, simply connect it to the computer with the USB cable. 
 
@@ -69,12 +83,14 @@ With everything ready now, we are going to upload and run one of the library exa
 
    <img src="img/ard-monitor-example.gif" height="230px"> 
 
+
+
 #### What's next!?
 
 This is just the start :rocket: !
 
 Find out more about the available API functions in the source code for the Serial API and Pulse API in the header files ```pas-co2-serial-ino.hpp``` and ```pas-co2-serial.hpp```,  and ```pas-co2-pulse-ino.hpp``` and ```pas-co2-pulse.hpp``` files respectively under the ```src``` folder. 
-The corresponding ```.cpp``` files include Doxygen comments with the description and usage of each function, which is also available in html [here]().
+The corresponding ```.cpp``` files include Doxygen comments with the description and usage of each function, which is also available in html [here](https://infineon.github.io/pas-co2-sensor/doxygen/html/index.html).
 
 And of course, don't forget to check out the available Arduino [examples](Ino-Examples) under the ```examples``` folder.
 

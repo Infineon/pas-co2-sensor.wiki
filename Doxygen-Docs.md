@@ -1,1 +1,1 @@
-Find the complete **Doxygen** source code documentation [here](https://curly-lamp-c15cd16d.pages.github.io/doxygen/html/index.html).
+Find the complete **Doxygen** source code documentation [here](https://infineon.github.io/pas-co2-sensor/doxygen/html/index.html).

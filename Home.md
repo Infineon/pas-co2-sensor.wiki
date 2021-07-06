@@ -28,7 +28,6 @@ For more information about the sensor visit the Infineon product [site](https://
 * Platform Abstracted Architecture
 * Supported software frameworks
     * Arduino
-    * ModusToolbox PSoC6
 
 ### Wiki Sections
 

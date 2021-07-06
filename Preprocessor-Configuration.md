@@ -2,8 +2,6 @@ The *src/config* sources provides the C-macro level library configuration.
 
 Through defines configuration the different modules of the library are conditionally compiled. ```#ifdef/#ifndef``` guards are added to all source files for the framework specific sources. Therefore, only the code needed is added to the binary. The main selectable parameters are:
 
-- **Software Framework**. Select the target software framework for which the library is to be compiled. Check the available ones in the *Software Frameworks* wiki section and in the *src/framework* sources folder.
-
 - **Hardware Interfaces**. The main hardware interfaces to interact with the PAS CO2 sensor are the Serial (UART or I2C) communication or the Pulse (PWM software or hardware) output. Therefore, up to 5 options are possible. The defines values are designed as bit masks, so  from all interfaces to just a single one can be selectively enabled or disabled.
 
 - **Logger**. The entire logger and the individual software modules and/or debugging level traces can be enabled or disable via these macro group.

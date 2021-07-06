@@ -31,11 +31,25 @@
 <br>
 
 * [Getting Started](Ino-Getting-Started). Check this Arduino getting started tutorial using this Shield2Go.
-* [Quick Start Guide S2Go]() (Arduino)
+* [Quick Start Guide S2Go]() (Coming soon)(Arduino)
 
 </details>
 
-### PAS CO2 Sensor Stand-alone
+#### PAS CO2 Miniboard
+
+<img src="img/pas-co2-miniboard.jpg" width="200px">
+
+<details>
+    <summary><a name="pasco2shield2go"></a> More information about the PAS CO2 Miniboard</summary>
+
+<br>
+
+* [Getting Started](Ino-Getting-Started). Check this Arduino getting started tutorial using this Miniboard.
+* [Product page](https://www.infineon.com/cms/en/product/evaluation-boards/eval_pasco2_miniboard/#)
+
+</details>
+
+### PAS CO2 Sensor Stand-alone 
 
 <img src="img/pas-co2-module.png" width="200px">
 
@@ -94,8 +108,8 @@ In principle, this output type will be used in the absence of a serial interface
 <br>
 
 * [Product website](https://www.infineon.com/cms/en/product/sensor/co2-sensors/)
-* [PAS CO2 Sensor Manual]()
-* [PAS CO2 Sensor Datasheet]()
+* [PAS CO2 Sensor Documentation](https://www.infineon.com/cms/en/product/sensor/co2-sensors/?gclid=CjwKCAjwz_WGBhA1EiwAUAxIce7KwQ3A1gGkj3mH2khvUVBCpifVZVazzWuLj0MNeNjxWFjOZPBJ0RoCSjcQAvD_BwE&gclsrc=aw.ds#!documents)
+* [PAS CO2 Sensor Datasheet](https://www.infineon.com/dgdl/Infineon-EVAL_PASCO2_SENSOR-DataSheet-v01_00-EN.pdf?fileId=5546d462758f5bd10175934ec4215c6a)
 
 </details>
 
@@ -109,7 +123,6 @@ MCU Platforms |
 ---           |
 [XMC 2Go](https://www.infineon.com/cms/en/product/evaluation-boards/kit_xmc_2go_xmc1100_v1/) | 
 [XMC4700 Relax Kit for 5V Shields](https://www.infineon.com/cms/en/product/evaluation-boards/kit_xmc47_relax_5v_ad_v1/) |
-[CY8CPROTO-062-4343W](https://www.cypress.com/documentation/development-kitsboards/psoc-6-wi-fi-bt-prototyping-kit-cy8cproto-062-4343w) | 
 <!--[Arduino Uno Rev3](https://store.arduino.cc/arduino-uno-rev3) | -->
 
 <br>

@@ -13,7 +13,7 @@ Library name: ```pas-co2-sensor```
 
 ### Arduino IDE Manual Installation
 
-Download the desired .zip library version from the repository [releases](https://github.com/Infineon/pas-co2-sensor/releases) section.
+Download the desired .zip library version from the repository [releases](https://github.com/Infineon/arduino-pas-co2-sensor/releases) section.
  
 :warning: As a general recommendation, direct downloads from the master branch should be avoided. Even if it should not, it could contain incomplete or faulty code.
 

@@ -1,4 +1,4 @@
-The following [examples](https://github.com/Infineon/pas-co2-sensor/tree/master/examples) are provided for Arduino, for each the [Serial](PAS-CO2-Serial-API) and the [Pulse](PAS-CO2-Pulse-API) APIs:
+The following [examples](https://github.com/Infineon/arduino-pas-co2-sensor/tree/master/examples) are provided for Arduino, for each the [Serial](PAS-CO2-Serial-API) and the [Pulse](PAS-CO2-Pulse-API) APIs:
 
 Serial Examples  |         |
 ---              |---      |
