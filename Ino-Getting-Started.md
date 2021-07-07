@@ -81,7 +81,7 @@ With everything ready now, we are going to upload and run one of the library exa
 
     Finally, we can check the monitor output <img src="img/ard-serial-button.png" width="17">. Do not forget to select the proper baudrate. You can blow in the sensor to see how the CO2 values change :) 
 
-   <img src="img/ard-monitor-example.png" height="230px"> 
+   <img src="img/ard-monitor-example.png" height="260px"> 
 
 
 
