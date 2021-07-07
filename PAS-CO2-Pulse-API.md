@@ -10,4 +10,4 @@ List of PAS CO2 Pulse public API functions:
 * getCO2()
 * reset()
 
-Find the complete documentation for each function and rest of the library code structures in the [PAS CO2 Pulse API](https://curly-lamp-c15cd16d.pages.github.io/doxygen/html/d5/d1f/group__co2papi.html) Doxygen docs section.
+Find the complete documentation for each function and rest of the library code structures in the [PAS CO2 Pulse API](https://infineon.github.io/pas-co2-sensor/doxygen/html/d5/d1f/group__co2papi.html) Doxygen docs section.
