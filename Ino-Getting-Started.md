@@ -37,7 +37,7 @@ Micro-USB to USB A cable |
 
 2. **Install the library**. In the Arduino IDE, go to the menu *Sketch > Include library > Library Manager*. Type **pas-co2-sensor** and install the library.
 
-    <!-- <img src="img/ard-library-manager.png" width="500"> -->
+    <img src="img/ard-library-manager.png" width="500">
 
 
 #### Hardware Setup
