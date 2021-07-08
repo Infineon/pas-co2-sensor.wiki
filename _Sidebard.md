@@ -18,7 +18,6 @@
     - <a href="Ino-Library-Installation">Lib Installation</a><br> 
     - <a href="Ino-Examples">Ino Examples</a><br>
     - <a href="Arduino-API">Arduino API</a><br>
-    
-<!-- <a href="PlatformIO">PlatformIO</a><br> -->
+    - <a href="PlatformIO">PlatformIO</a><br>
 
 <a href="Related-Links"><b>5. Related Links</b></a><br>

@@ -17,8 +17,8 @@ board = xmc1100_xmc2go
 framework = arduino
 
 lib_deps =
-# Using a library name
-pas-co2-sensor
-    
-# Using the repository URL
-    https://github.com/Infineon/arduino-pas-co2-sensor.git#master
+     infineon/pas-co2-sensor @ ^1.0.3
+```
+
+Find more information in the [PlatformIO Registry](https://platformio.org/lib/show/12518/pas-co2-sensor).
+
